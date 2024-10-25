@@ -23,7 +23,7 @@ Adding mail
 
 <div align = "left">
           <a href="https://www.youtube.com/watch?v=x3DotgeZtWk">  
-              <img src="https://www.youtube.com/vi/x3DotgeZtWk/0.jpg" style ="width:100%;">  
+              <img src="https://img.youtube.com/vi/x3DotgeZtWk/0.jpg" style ="width:100%;">  
           </a>
 </div>
 
