@@ -1,1 +1,13 @@
-Welcome to the Technical_Writing wiki!
+# Heading 1 
+Creating a table 
+
+| Id| Name | Salary|
+--- |--- |---|
+|1|Christy|350000|
+|2|Yohan|450000|
+
+## Heading 2
+
+### Heading 3
+
+ **Welcome to the Technical Writing wiki!** 
