@@ -21,6 +21,13 @@
 Adding mail
 ![christy.thomaswork13@gmail.com]
 
+<div align = "left">
+          <a href="https://www.youtube.com/watch?v=x3DotgeZtWk">  
+              <img src="https://www.youtube.com/vi/x3DotgeZtWk/0.jpg" style ="width:100%;">  
+          </a>
+</div>
+
+
 
 
  **Welcome to the Technical Writing wiki!** 
