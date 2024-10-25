@@ -1,5 +1,5 @@
 # Heading 1 
-Creating a table 
+**Creating a table** 
 
 | Id| Name | Salary|
 --- |--- |---|
@@ -7,6 +7,9 @@ Creating a table
 |2|Yohan|450000|
 
 ## Heading 2
+**Inserting Image**
+![An Image of a bird. ](git.sample.png)
+
 
 ### Heading 3
 
