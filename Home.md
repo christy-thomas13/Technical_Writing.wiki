@@ -8,7 +8,7 @@
 
 ## Heading 2
 **Inserting Image**
-![An Image of a bird. ](git.sample.png)
+![An Image of a bird. ](https://github.com/christy-thomas13/Technical_Writing/blob/main/git.sample.png)
 
 
 ### Heading 3
