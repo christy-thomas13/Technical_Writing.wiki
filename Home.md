@@ -12,5 +12,7 @@
 
 
 ### Heading 3
+Adding mail
+[christy.thomaswork13@gmail.com](mail to: christy.thomaswork13@gmail.com)
 
  **Welcome to the Technical Writing wiki!** 
